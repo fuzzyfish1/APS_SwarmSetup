@@ -1,0 +1,273 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-07-15 12:55 CDT
+Stats: 0:00:03 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 42.55% done; ETC: 12:55 (0:00:05 remaining)
+Stats: 0:00:10 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 79.21% done; ETC: 12:55 (0:00:03 remaining)
+Stats: 0:00:12 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 83.53% done; ETC: 12:55 (0:00:02 remaining)
+Stats: 0:00:13 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 86.08% done; ETC: 12:55 (0:00:02 remaining)
+Stats: 0:00:14 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 87.84% done; ETC: 12:55 (0:00:02 remaining)
+Stats: 0:00:17 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 90.20% done; ETC: 12:55 (0:00:02 remaining)
+Stats: 0:00:19 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 92.16% done; ETC: 12:55 (0:00:02 remaining)
+Stats: 0:00:20 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 93.92% done; ETC: 12:55 (0:00:01 remaining)
+Debugging Increased to 1.
+Stats: 0:00:24 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 98.63% done; ETC: 12:55 (0:00:00 remaining)
+Current sending rates: 5.99 packets / s, 245.08 bytes / s.
+Stats: 0:00:25 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 99.02% done; ETC: 12:55 (0:00:00 remaining)
+Current sending rates: 6.24 packets / s, 209.21 bytes / s.
+Stats: 0:00:25 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 99.02% done; ETC: 12:55 (0:00:00 remaining)
+Current sending rates: 6.24 packets / s, 198.27 bytes / s.
+Overall sending rates: 17.25 packets / s, 724.68 bytes / s.
+mass_rdns: Using DNS server 127.0.0.53
+mass_rdns: 0.00s 0/59 [#: 1, OK: 0, NX: 0, DR: 0, SF: 0, TR: 11]
+mass_rdns: 0.00s 50/59 [#: 1, OK: 50, NX: 0, DR: 0, SF: 0, TR: 59]
+DNS resolution of 59 IPs took 0.01s. Mode: Async [#: 1, OK: 59, NX: 0, DR: 0, SF: 0, TR: 59, CN: 0]
+Nmap scan report for Pixel-7-Pro.attlocal.net (192.168.1.65)
+Host is up (0.80s latency).
+MAC Address: 9E:F0:11:BE:C4:2B (Unknown)
+Final times for host: srtt: 804235 rttvar: 804235  to: 4021175
+Nmap scan report for LAPTOP-QNKTP5MF (192.168.1.72)
+Host is up (0.34s latency).
+MAC Address: 9C:2F:9D:5E:BF:3B (Liteon Technology)
+Final times for host: srtt: 336999 rttvar: 336999  to: 1684995
+Nmap scan report for iPad.attlocal.net (192.168.1.82)
+Host is up (0.36s latency).
+MAC Address: CA:6B:51:3B:22:F3 (Unknown)
+Final times for host: srtt: 360271 rttvar: 360271  to: 1801355
+Nmap scan report for DESKTOP-M0K6AJB (192.168.1.83)
+Host is up (0.31s latency).
+MAC Address: BA:CE:12:09:87:03 (Unknown)
+Final times for host: srtt: 308259 rttvar: 308259  to: 1541295
+Nmap scan report for BRWC0B5D729B00C (192.168.1.89)
+Host is up (0.36s latency).
+MAC Address: C0:B5:D7:29:B0:0C (Chongqing Fugui Electronics)
+Final times for host: srtt: 360256 rttvar: 360256  to: 1801280
+Nmap scan report for LAPTOP-72H15EGI (192.168.1.99)
+Host is up (0.36s latency).
+MAC Address: 9C:2F:9D:62:FE:DB (Liteon Technology)
+Final times for host: srtt: 360267 rttvar: 360267  to: 1801335
+Nmap scan report for LGwebOSTV.attlocal.net (192.168.1.103)
+Host is up (0.36s latency).
+MAC Address: 4C:BA:D7:0F:A1:B4 (LG Innotek)
+Final times for host: srtt: 360234 rttvar: 360234  to: 1801170
+Nmap scan report for iPad (192.168.1.111)
+Host is up (0.052s latency).
+MAC Address: 3A:7A:EE:8E:1E:EF (Unknown)
+Final times for host: srtt: 51916 rttvar: 51916  to: 259580
+Nmap scan report for APS-ipad-28 (192.168.1.112)
+Host is up (0.36s latency).
+MAC Address: 32:2D:7E:45:B0:83 (Unknown)
+Final times for host: srtt: 360219 rttvar: 360219  to: 1801095
+Nmap scan report for CastTV.attlocal.net (192.168.1.114)
+Host is up (0.36s latency).
+MAC Address: A0:6A:44:B4:E4:63 (Vizio)
+Final times for host: srtt: 360216 rttvar: 360216  to: 1801080
+Nmap scan report for 5829a7ca768cfb796523609b39f046d2.attlocal.net (192.168.1.115)
+Host is up (0.36s latency).
+MAC Address: 9C:2F:9D:62:FE:EB (Liteon Technology)
+Final times for host: srtt: 360239 rttvar: 360239  to: 1801195
+Nmap scan report for LGwebOSTV.attlocal.net (192.168.1.116)
+Host is up (0.36s latency).
+MAC Address: 80:5B:65:4C:4C:FE (LG Innotek)
+Final times for host: srtt: 360212 rttvar: 360212  to: 1801060
+Nmap scan report for Linux.attlocal.net (192.168.1.118)
+Host is up (0.0089s latency).
+MAC Address: 88:A9:A7:9B:55:E9 (FlashForge)
+Final times for host: srtt: 8916 rttvar: 8916  to: 100000
+Nmap scan report for apsinstructor4.attlocal.net (192.168.1.121)
+Host is up (0.36s latency).
+MAC Address: 08:8E:90:1E:22:33 (Intel Corporate)
+Final times for host: srtt: 360204 rttvar: 360204  to: 1801020
+Nmap scan report for apscc9 (192.168.1.122)
+Host is up (0.0090s latency).
+MAC Address: 84:7B:EB:03:CC:9F (Dell)
+Final times for host: srtt: 9045 rttvar: 9045  to: 100000
+Nmap scan report for Jimmy_Laptop_4 (192.168.1.123)
+Host is up.
+MAC Address: 04:F0:EE:81:9D:77 (Unknown)
+Nmap scan report for LAPTOP-7PMF6HE8.attlocal.net (192.168.1.128)
+Host is up (0.36s latency).
+MAC Address: 9C:2F:9D:62:8A:19 (Liteon Technology)
+Final times for host: srtt: 360218 rttvar: 360218  to: 1801090
+Nmap scan report for LAPTOP-B43MJPLM.attlocal.net (192.168.1.134)
+Host is up (0.65s latency).
+MAC Address: EC:63:D7:8F:45:71 (Intel Corporate)
+Final times for host: srtt: 654885 rttvar: 654885  to: 3274425
+Nmap scan report for EPSONC42905 (192.168.1.141)
+Host is up (0.38s latency).
+MAC Address: F8:25:51:C4:29:05 (Seiko Epson)
+Final times for host: srtt: 375879 rttvar: 375879  to: 1879395
+Nmap scan report for none.attlocal.net (192.168.1.147)
+Host is up (0.65s latency).
+MAC Address: 08:C2:24:E4:4F:D4 (Unknown)
+Final times for host: srtt: 654842 rttvar: 654842  to: 3274210
+Nmap scan report for iPhone.attlocal.net (192.168.1.149)
+Host is up (0.65s latency).
+MAC Address: 2E:84:29:AA:93:2C (Unknown)
+Final times for host: srtt: 654839 rttvar: 654839  to: 3274195
+Nmap scan report for Gabrielle.attlocal.net (192.168.1.150)
+Host is up (0.65s latency).
+MAC Address: 0A:A0:18:F0:C7:EB (Unknown)
+Final times for host: srtt: 654838 rttvar: 654838  to: 3274190
+Nmap scan report for Linux (192.168.1.151)
+Host is up (0.045s latency).
+MAC Address: 24:A1:0D:B0:74:75 (Unknown)
+Final times for host: srtt: 45085 rttvar: 45085  to: 225425
+Nmap scan report for LAPTOP-4J236RRG.attlocal.net (192.168.1.152)
+Host is up (0.65s latency).
+MAC Address: CC:47:40:92:17:8B (Unknown)
+Final times for host: srtt: 654834 rttvar: 654834  to: 3274170
+Nmap scan report for iPhone.attlocal.net (192.168.1.154)
+Host is up (0.49s latency).
+MAC Address: CE:28:91:18:39:DB (Unknown)
+Final times for host: srtt: 489503 rttvar: 489503  to: 2447515
+Nmap scan report for Amazon.attlocal.net (192.168.1.156)
+Host is up (0.43s latency).
+MAC Address: 30:30:F9:B3:96:90 (Unknown)
+Final times for host: srtt: 427763 rttvar: 427763  to: 2138815
+Nmap scan report for Mac (192.168.1.159)
+Host is up (0.61s latency).
+MAC Address: C6:67:35:92:C9:05 (Unknown)
+Final times for host: srtt: 613476 rttvar: 613476  to: 3067380
+Nmap scan report for STUDENTAPS-IR2.attlocal.net (192.168.1.163)
+Host is up (0.13s latency).
+MAC Address: 60:E9:AA:88:95:03 (Cloud Network Technology Singapore PTE.)
+Final times for host: srtt: 131467 rttvar: 131467  to: 657335
+Nmap scan report for DESKTOP-R2BKE12 (192.168.1.164)
+Host is up (0.43s latency).
+MAC Address: 20:79:18:2D:10:2C (Intel Corporate)
+Final times for host: srtt: 427759 rttvar: 427759  to: 2138795
+Nmap scan report for Galaxy-A14-5G (192.168.1.167)
+Host is up (0.31s latency).
+MAC Address: 0E:D8:BE:A8:F4:BE (Unknown)
+Final times for host: srtt: 305193 rttvar: 305193  to: 1525965
+Nmap scan report for Sreedevi (192.168.1.168)
+Host is up (0.0038s latency).
+MAC Address: 24:A1:0D:B0:71:38 (Unknown)
+Final times for host: srtt: 3763 rttvar: 5000  to: 100000
+Nmap scan report for GabrielleAPS.attlocal.net (192.168.1.169)
+Host is up (0.61s latency).
+MAC Address: 6C:A1:00:59:D8:C8 (Intel Corporate)
+Final times for host: srtt: 611089 rttvar: 611089  to: 3055445
+Nmap scan report for Samsung (192.168.1.171)
+Host is up (0.56s latency).
+MAC Address: C0:48:E6:33:17:6A (Samsung Electronics)
+Final times for host: srtt: 562124 rttvar: 562124  to: 2810620
+Nmap scan report for iPad (192.168.1.172)
+Host is up (0.13s latency).
+MAC Address: A6:1E:EF:04:C0:EC (Unknown)
+Final times for host: srtt: 128497 rttvar: 128497  to: 642485
+Nmap scan report for c3844a7f-1688-4b5e-8a5b-ca2de523293d.attlocal.net (192.168.1.178)
+Host is up (0.21s latency).
+MAC Address: CC:47:40:42:E6:1F (Unknown)
+Final times for host: srtt: 213570 rttvar: 213570  to: 1067850
+Nmap scan report for iPad (192.168.1.181)
+Host is up (0.52s latency).
+MAC Address: B0:BE:83:7D:ED:D3 (Apple)
+Final times for host: srtt: 517236 rttvar: 517236  to: 2586180
+Nmap scan report for LAPTOP-22NJM4D9.attlocal.net (192.168.1.191)
+Host is up (0.27s latency).
+MAC Address: F8:3D:C6:72:86:46 (Unknown)
+Final times for host: srtt: 266687 rttvar: 266687  to: 1333435
+Nmap scan report for Blake-s-Z-Flip7.attlocal.net (192.168.1.193)
+Host is up (0.28s latency).
+MAC Address: 9C:2F:9D:62:C5:75 (Liteon Technology)
+Final times for host: srtt: 281014 rttvar: 281014  to: 1405070
+Nmap scan report for LAPTOP-CA04A20E (192.168.1.198)
+Host is up (0.27s latency).
+MAC Address: 9C:2F:9D:5E:46:B3 (Liteon Technology)
+Final times for host: srtt: 266671 rttvar: 266671  to: 1333355
+Nmap scan report for Subbu-s-S23-FE (192.168.1.199)
+Host is up (0.28s latency).
+MAC Address: 36:E4:88:85:FF:F2 (Unknown)
+Final times for host: srtt: 282946 rttvar: 373246  to: 1775930
+Nmap scan report for ubuntu-server (192.168.1.201)
+Host is up (0.27s latency).
+MAC Address: 9C:2F:9D:62:AC:29 (Liteon Technology)
+Final times for host: srtt: 266666 rttvar: 266666  to: 1333330
+Nmap scan report for Samsung.attlocal.net (192.168.1.203)
+Host is up (0.27s latency).
+MAC Address: 54:3A:D6:FA:E0:18 (Samsung Electronics)
+Final times for host: srtt: 266663 rttvar: 266663  to: 1333315
+Nmap scan report for LAPTOP-IQ9ITG2O.attlocal.net (192.168.1.207)
+Host is up (0.27s latency).
+MAC Address: F8:3D:C6:74:06:DC (Unknown)
+Final times for host: srtt: 266656 rttvar: 266656  to: 1333280
+Nmap scan report for Sunitas-Laptop (192.168.1.211)
+Host is up (0.0096s latency).
+MAC Address: 24:A1:0D:B0:74:57 (Unknown)
+Final times for host: srtt: 9574 rttvar: 9247  to: 100000
+Nmap scan report for iPad.attlocal.net (192.168.1.212)
+Host is up (0.27s latency).
+MAC Address: DE:44:6A:F2:CC:92 (Unknown)
+Final times for host: srtt: 266637 rttvar: 266637  to: 1333185
+Nmap scan report for Chromecast-Ultra (192.168.1.218)
+Host is up (0.92s latency).
+MAC Address: 1C:F2:9A:04:74:5E (Google)
+Final times for host: srtt: 920457 rttvar: 920457  to: 4602285
+Nmap scan report for BRWF4289DE40BB8.attlocal.net (192.168.1.223)
+Host is up (0.22s latency).
+MAC Address: F4:28:9D:E4:0B:B8 (Unknown)
+Final times for host: srtt: 216550 rttvar: 266714  to: 1283406
+Nmap scan report for BRWCC5EF8E7AD7B (192.168.1.224)
+Host is up (0.63s latency).
+MAC Address: CC:5E:F8:E7:AD:7B (Cloud Network Technology Singapore PTE.)
+Final times for host: srtt: 632669 rttvar: 632669  to: 3163345
+Nmap scan report for June.attlocal.net (192.168.1.231)
+Host is up (1.2s latency).
+MAC Address: 00:91:9E:D5:08:9F (Intel Corporate)
+Final times for host: srtt: 1225539 rttvar: 1225539  to: 6127695
+Nmap scan report for apsstudent2.attlocal.net (192.168.1.233)
+Host is up (0.20s latency).
+MAC Address: 9C:2F:9D:62:FE:D9 (Liteon Technology)
+Final times for host: srtt: 204520 rttvar: 204520  to: 1022600
+Nmap scan report for xTool (192.168.1.235)
+Host is up (1.2s latency).
+MAC Address: 6C:05:D3:62:2C:FF (Unknown)
+Final times for host: srtt: 1215385 rttvar: 1215385  to: 6076925
+Nmap scan report for iPhone.attlocal.net (192.168.1.238)
+Host is up (0.28s latency).
+MAC Address: 02:65:B0:28:86:35 (Unknown)
+Final times for host: srtt: 282310 rttvar: 282310  to: 1411550
+Nmap scan report for Watch (192.168.1.240)
+Host is up (0.0049s latency).
+MAC Address: 84:7B:EB:28:26:AB (Dell)
+Final times for host: srtt: 4904 rttvar: 5000  to: 100000
+Nmap scan report for Aayushis-MacBook-Air-5 (192.168.1.241)
+Host is up (0.0049s latency).
+MAC Address: 84:7B:EB:2C:A5:13 (Dell)
+Final times for host: srtt: 4882 rttvar: 5000  to: 100000
+Nmap scan report for apscc12 (192.168.1.242)
+Host is up (0.0049s latency).
+MAC Address: F8:CA:B8:2E:C5:D7 (Dell)
+Final times for host: srtt: 4879 rttvar: 5000  to: 100000
+Nmap scan report for apscc4 (192.168.1.244)
+Host is up (0.0049s latency).
+MAC Address: 84:7B:EB:0A:84:67 (Dell)
+Final times for host: srtt: 4861 rttvar: 5000  to: 100000
+Nmap scan report for apscc7.attlocal.net (192.168.1.245)
+Host is up (0.0049s latency).
+MAC Address: F8:CA:B8:63:A6:95 (Dell)
+Final times for host: srtt: 4857 rttvar: 5000  to: 100000
+Nmap scan report for apscc0.attlocal.net (192.168.1.249)
+Host is up (0.0048s latency).
+MAC Address: F8:CA:B8:06:83:55 (Dell)
+Final times for host: srtt: 4846 rttvar: 5000  to: 100000
+Nmap scan report for dsldevice (192.168.1.254)
+Host is up (0.0041s latency).
+MAC Address: AC:8F:A9:CA:A8:E2 (Nokia Solutions and Networks GmbH & KG)
+Final times for host: srtt: 4085 rttvar: 5000  to: 100000
+mass_rdns: 0.00s 0/1 [#: 1, OK: 0, NX: 0, DR: 0, SF: 0, TR: 1]
+DNS resolution of 1 IPs took 0.00s. Mode: Async [#: 1, OK: 1, NX: 0, DR: 0, SF: 0, TR: 1, CN: 0]
+Nmap scan report for fishlap (192.168.1.143)
+Host is up.
+Read from /usr/bin/../share/nmap: nmap-mac-prefixes.
+Nmap done: 256 IP addresses (60 hosts up) scanned in 27.11 seconds

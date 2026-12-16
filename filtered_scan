@@ -1,0 +1,34 @@
+Nmap scan report for apscc9 (192.168.1.122)
+Host is up (0.0090s latency).
+MAC Address: 84:7B:EB:03:CC:9F (Dell)
+Final times for host: srtt: 9045 rttvar: 9045  to: 100000
+
+Nmap scan report for Watch (192.168.1.240)
+Host is up (0.0049s latency).
+MAC Address: 84:7B:EB:28:26:AB (Dell)
+Final times for host: srtt: 4904 rttvar: 5000  to: 100000
+
+Nmap scan report for Aayushis-MacBook-Air-5 (192.168.1.241)
+Host is up (0.0049s latency).
+MAC Address: 84:7B:EB:2C:A5:13 (Dell)
+Final times for host: srtt: 4882 rttvar: 5000  to: 100000
+
+Nmap scan report for apscc12 (192.168.1.242)
+Host is up (0.0049s latency).
+MAC Address: F8:CA:B8:2E:C5:D7 (Dell)
+Final times for host: srtt: 4879 rttvar: 5000  to: 100000
+
+Nmap scan report for apscc4 (192.168.1.244)
+Host is up (0.0049s latency).
+MAC Address: 84:7B:EB:0A:84:67 (Dell)
+Final times for host: srtt: 4861 rttvar: 5000  to: 100000
+
+Nmap scan report for apscc7.attlocal.net (192.168.1.245)
+Host is up (0.0049s latency).
+MAC Address: F8:CA:B8:63:A6:95 (Dell)
+Final times for host: srtt: 4857 rttvar: 5000  to: 100000
+
+Nmap scan report for apscc0.attlocal.net (192.168.1.249)
+Host is up (0.0048s latency).
+MAC Address: F8:CA:B8:06:83:55 (Dell)
+Final times for host: srtt: 4846 rttvar: 5000  to: 100000
