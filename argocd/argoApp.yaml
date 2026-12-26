@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/fuzzyfish1/APS_SwarmSetup.git
-    targetRevision: main
+    targetRevision: K3-dev
     path: k8s
     directory:
       recurse: true      # remove this block if you use Helm or Kustomize
