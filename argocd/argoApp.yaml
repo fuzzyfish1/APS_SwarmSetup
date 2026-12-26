@@ -1,0 +1,22 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: my-repo
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/fuzzyfish1/APS_SwarmSetup.git
+    targetRevision: main
+    path: k8s
+    directory:
+      recurse: true      # remove this block if you use Helm or Kustomize
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: my-apps
+  syncPolicy:
+    automated:
+      prune: true        # removed from Git = deleted from the cluster
+      selfHeal: true     # manual changes get reverted to match Git
+    syncOptions:
+      - CreateNamespace=true
